@@ -16,6 +16,7 @@ import {
 } from '../utils/storage';
 import Tooltip from '../components/Tooltip';
 import SmartInsights from '../components/SmartInsights';
+import { DashboardSkeleton } from '../components/Skeleton';
 import { useAuth } from '../contexts/AuthContext';
 
 function Dashboard() {
@@ -183,7 +184,7 @@ function Dashboard() {
   const proteinGap = Math.max(0, dailyTargets.protein - totalProtein);
   const visibleChips = showAllChips ? quickAddItems : quickAddItems.slice(0, 8);
 
-  if (loading) return <div className="page dashboard-v2"><div className="loading">Loading...</div></div>;
+  if (loading) return <DashboardSkeleton />;
 
   return (
     <div className="page dashboard-v2">

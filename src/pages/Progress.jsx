@@ -7,6 +7,7 @@ import {
   getAllFoodLogs, calculateStreak
 } from '../utils/storage';
 import { dayOrder } from '../data/workoutPlan';
+import { ProgressSkeleton } from '../components/Skeleton';
 
 function Progress() {
   const navigate = useNavigate();
@@ -42,9 +43,7 @@ function Progress() {
   const last30 = getLast30Days();
   const proteinHistory = getProteinHistory(allFoodLogs);
 
-  if (loading) {
-    return <div className="page progress-v2"><div className="loading">Loading...</div></div>;
-  }
+  if (loading) return <ProgressSkeleton />;
 
   return (
     <div className="page progress-v2">
