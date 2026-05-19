@@ -1,0 +1,326 @@
+{
+  "users": [
+    {
+      "id": "atharva_1778739989977",
+      "name": "Atharva",
+      "avatar": "💪",
+      "createdAt": "2026-05-14T06:26:29.977Z"
+    },
+    {
+      "id": "test_1778742180756",
+      "name": "Test",
+      "avatar": "🏋️",
+      "createdAt": "2026-05-14T07:03:00.756Z"
+    }
+  ],
+  "userData": {
+    "atharva_1778739989977": {
+      "daily": {
+        "2026-05-14": {
+          "workoutDone": true,
+          "waterLiters": 0
+        },
+        "2026-05-12": {
+          "workoutDone": true,
+          "waterLiters": 0
+        },
+        "2026-05-11": {
+          "workoutDone": true,
+          "waterLiters": 0
+        },
+        "2026-05-19": {
+          "workoutDone": true,
+          "waterLiters": 0
+        }
+      },
+      "foodLog": {
+        "2026-05-14": [
+          {
+            "name": "Pakora / Bhajiya (5 pcs)",
+            "protein": 4,
+            "calories": 300,
+            "mealSlot": "extra",
+            "id": 1778742379368,
+            "timestamp": "12:36 pm"
+          }
+        ],
+        "2026-05-11": [
+          {
+            "name": "Chocolate / Candy Bar",
+            "protein": 3,
+            "calories": 250,
+            "mealSlot": "extra",
+            "id": 1778741855903,
+            "timestamp": "12:27 pm"
+          },
+          {
+            "name": "Ice Cream (1 scoop)",
+            "protein": 3,
+            "calories": 200,
+            "mealSlot": "extra",
+            "id": 1778741856914,
+            "timestamp": "12:27 pm"
+          },
+          {
+            "name": "Chocolate / Candy Bar",
+            "protein": 3,
+            "calories": 250,
+            "mealSlot": "extra",
+            "id": 1778741858087,
+            "timestamp": "12:27 pm"
+          },
+          {
+            "name": "Chips / Namkeen (1 packet)",
+            "protein": 3,
+            "calories": 300,
+            "mealSlot": "extra",
+            "id": 1778741859876,
+            "timestamp": "12:27 pm"
+          },
+          {
+            "name": "Cold Drink / Soda (500ml)",
+            "protein": 0,
+            "calories": 210,
+            "mealSlot": "extra",
+            "id": 1778741861240,
+            "timestamp": "12:27 pm"
+          },
+          {
+            "name": "Chips / Namkeen (1 packet)",
+            "protein": 3,
+            "calories": 300,
+            "mealSlot": "extra",
+            "id": 1778741864411,
+            "timestamp": "12:27 pm"
+          }
+        ],
+        "2026-05-18": [],
+        "2026-05-19": [
+          {
+            "name": "Whey + 300ml Water",
+            "protein": 25,
+            "calories": 120,
+            "category": "protein",
+            "id": 1779192315986,
+            "timestamp": "05:35 pm"
+          },
+          {
+            "name": "Tea (1 cup)",
+            "protein": 1,
+            "calories": 50,
+            "category": "beverage",
+            "id": 1779192317005,
+            "timestamp": "05:35 pm"
+          },
+          {
+            "name": "Poha (1 plate)",
+            "protein": 5,
+            "calories": 180,
+            "category": "staple",
+            "id": 1779192515392,
+            "timestamp": "05:38 pm"
+          },
+          {
+            "name": "Poha (1 plate)",
+            "protein": 5,
+            "calories": 180,
+            "category": "staple",
+            "id": 1779192516071,
+            "timestamp": "05:38 pm"
+          },
+          {
+            "name": "Jwari Bhakri (1)",
+            "protein": 3,
+            "calories": 110,
+            "category": "staple",
+            "id": 1779193648053,
+            "timestamp": "05:57 pm"
+          },
+          {
+            "name": "Black Coffee",
+            "protein": 0,
+            "calories": 5,
+            "category": "beverage",
+            "id": 1779193699720,
+            "timestamp": "05:58 pm"
+          },
+          {
+            "name": "Chival / Ghol Bhaji - Purslane (1 bowl)",
+            "protein": 3,
+            "calories": 90,
+            "category": "sabzi",
+            "id": 1779193817481,
+            "timestamp": "06:00 pm"
+          },
+          {
+            "name": "Tea (1 cup)",
+            "protein": 1,
+            "calories": 50,
+            "category": "beverage",
+            "id": 1779194058716,
+            "timestamp": "06:04 pm"
+          },
+          {
+            "name": "Buttermilk / Chaas (1 glass)",
+            "protein": 4,
+            "calories": 60,
+            "category": "protein",
+            "id": 1779194069817,
+            "timestamp": "06:04 pm"
+          },
+          {
+            "name": "Brown Bread (1 slice)",
+            "protein": 3,
+            "calories": 75,
+            "category": "staple",
+            "id": 1779194496873,
+            "timestamp": "06:11 pm"
+          }
+        ]
+      },
+      "customWeights": {
+        "Seated Overhead Press": 12.5,
+        "Lateral Raises": 5,
+        "Rear Delt (Face Pull / Reverse Pec Deck)": 15
+      },
+      "weightLog": [
+        {
+          "date": "2026-05-19",
+          "weight": 82.5
+        }
+      ],
+      "customFoods": {
+        "pre-workout": {
+          "name": "Pre-Workout",
+          "protein": 2,
+          "calories": 110
+        },
+        "post-workout breakfast + whey": {
+          "name": "Post-Workout Breakfast + Whey",
+          "protein": 29,
+          "calories": 394
+        },
+        "light mini meal": {
+          "name": "Light Mini Meal",
+          "protein": 9,
+          "calories": 196
+        },
+        "proper lunch": {
+          "name": "Proper Lunch",
+          "protein": 28,
+          "calories": 480
+        },
+        "evening snack": {
+          "name": "Evening Snack",
+          "protein": 8,
+          "calories": 154
+        },
+        "tea": {
+          "name": "Tea",
+          "protein": 2,
+          "calories": 90
+        },
+        "optional light snack": {
+          "name": "Optional Light Snack",
+          "protein": 9,
+          "calories": 96
+        },
+        "dinner": {
+          "name": "Dinner",
+          "protein": 25,
+          "calories": 413
+        },
+        "chocolate / candy bar": {
+          "name": "Chocolate / Candy Bar",
+          "protein": 3,
+          "calories": 250
+        },
+        "ice cream (1 scoop)": {
+          "name": "Ice Cream (1 scoop)",
+          "protein": 3,
+          "calories": 200
+        },
+        "chips / namkeen (1 packet)": {
+          "name": "Chips / Namkeen (1 packet)",
+          "protein": 3,
+          "calories": 300
+        },
+        "cold drink / soda (500ml)": {
+          "name": "Cold Drink / Soda (500ml)",
+          "protein": 0,
+          "calories": 210
+        },
+        "pakora / bhajiya (5 pcs)": {
+          "name": "Pakora / Bhajiya (5 pcs)",
+          "protein": 4,
+          "calories": 300
+        },
+        "samosa (1)": {
+          "name": "Samosa (1)",
+          "protein": 3,
+          "calories": 250
+        },
+        "rolls / wrap": {
+          "name": "Rolls / Wrap",
+          "protein": 12,
+          "calories": 350
+        },
+        "yogurt": {
+          "name": "Yogurt",
+          "protein": 8,
+          "calories": 100
+        },
+        "whey + 300ml water": {
+          "name": "Whey + 300ml Water",
+          "protein": 25,
+          "calories": 120
+        },
+        "tea (1 cup)": {
+          "name": "Tea (1 cup)",
+          "protein": 1,
+          "calories": 50
+        },
+        "poha (1 plate)": {
+          "name": "Poha (1 plate)",
+          "protein": 5,
+          "calories": 180
+        },
+        "jwari bhakri (1)": {
+          "name": "Jwari Bhakri (1)",
+          "protein": 3,
+          "calories": 110
+        },
+        "black coffee": {
+          "name": "Black Coffee",
+          "protein": 0,
+          "calories": 5
+        },
+        "chival / ghol bhaji - purslane (1 bowl)": {
+          "name": "Chival / Ghol Bhaji - Purslane (1 bowl)",
+          "protein": 3,
+          "calories": 90
+        },
+        "buttermilk / chaas (1 glass)": {
+          "name": "Buttermilk / Chaas (1 glass)",
+          "protein": 4,
+          "calories": 60
+        },
+        "brown bread (1 slice)": {
+          "name": "Brown Bread (1 slice)",
+          "protein": 3,
+          "calories": 75
+        }
+      },
+      "settings": {},
+      "combos": []
+    },
+    "test_1778742180756": {
+      "daily": {},
+      "foodLog": {},
+      "customWeights": {},
+      "weightLog": [],
+      "customFoods": {},
+      "settings": {}
+    }
+  }
+}
